@@ -1,0 +1,14 @@
+function void main() {
+  var x = 0;
+  var i = 0;
+  while (i < 10) {
+    x = x + i;
+    i = i + 1;
+  }
+  if (x == 45) {
+    print_string("Sum is correct\n");
+    return 1;
+  } else {
+    return 0;
+  }
+}

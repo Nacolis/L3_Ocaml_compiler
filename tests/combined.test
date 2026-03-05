@@ -1,0 +1,27 @@
+function void main() {
+    
+    var x = 100;
+    print_string("x = ");
+    print_int(x);
+    print_newline();
+    
+    x %= 7;
+    print_string("x %= 7 => x = ");
+    print_int(x);
+    print_newline();
+    
+    x += 10;
+    print_string("x += 10 => x = ");
+    print_int(x);
+    print_newline();
+    
+    x *= 3;
+    print_string("x *= 3 => x = ");
+    print_int(x);
+    print_newline();
+    
+    var reste = x % 5;
+    print_string("x % 5 = ");
+    print_int(reste);
+    print_newline();
+}

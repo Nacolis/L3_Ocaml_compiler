@@ -1,0 +1,32 @@
+function void main() {
+    
+    var x = 10;
+    print_string("x = ");
+    print_int(x);
+    print_newline();
+    
+    x += 5;
+    print_string("After x += 5: ");
+    print_int(x);
+    print_newline();
+    
+    x -= 3;
+    print_string("After x -= 3: ");
+    print_int(x);
+    print_newline();
+    
+    x *= 2;
+    print_string("After x *= 2: ");
+    print_int(x);
+    print_newline();
+    
+    x /= 4;
+    print_string("After x /= 4: ");
+    print_int(x);
+    print_newline();
+    
+    x %= 5;
+    print_string("After x %= 5: ");
+    print_int(x);
+    print_newline();
+}

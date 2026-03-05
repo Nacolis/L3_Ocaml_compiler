@@ -1,0 +1,12 @@
+
+function void test() {
+
+}
+
+function int test() {
+    return 42;
+}
+
+function void main() {
+    test();
+}

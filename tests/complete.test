@@ -1,0 +1,73 @@
+
+function void main() {
+    
+    var x = 10;
+    var y = 5;
+    print_string("Arithmetique: ");
+    print_int((x + y) * 2 - x / y + x % 3);
+    print_newline();
+    
+    x += 5;
+    x *= 2;
+    x %= 7;
+    print_string("Operateurs composes: ");
+    print_int(x);
+    print_newline();
+    
+    var result = (x > 3) && (y < 10) || false;
+    print_string("Booleens: ");
+    print_bool(result);
+    print_newline();
+    
+    print_string("Boucle: ");
+    var sum = 0;
+    var i = 1;
+    while (i <= 5) {
+        sum += i;
+        i += 1;
+    }
+    print_int(sum);
+    print_newline();
+    
+    if (sum == 15) {
+        print_string("Somme correcte!\n");
+    } else {
+        print_string("Erreur\n");
+    }
+    
+    print_string("Factorielle de 6: ");
+    print_int(fact(6));
+    print_newline();
+    
+    print_string("Fibonacci de 8: ");
+    print_int(fib(8));
+    print_newline();
+    
+    print_string("Max(12, 7): ");
+    print_int(max(12, 7));
+    print_newline();
+}
+
+function int fact(int n) {
+    if (n <= 1) {
+        return 1;
+    } else {
+        return n * fact(n - 1);
+    }
+}
+
+function int fib(int n) {
+    if (n < 2) {
+        return n;
+    } else {
+        return fib(n - 1) + fib(n - 2);
+    }
+}
+
+function int max(int a, int b) {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
+}

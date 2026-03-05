@@ -1,0 +1,12 @@
+function void main() {
+    print_int(factorial(5));
+    print_newline();
+}
+
+function int factorial(int n) {
+    if (n <= 1) {
+        return 1;
+    } else {
+        return n * factorial(n - 1);
+    }
+}

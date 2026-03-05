@@ -1,0 +1,8 @@
+function void main() {
+    var x = 10;
+    if (x > 5) {
+        print_string("x est grand\n");
+    } else {
+        print_string("x est petit\n");
+    }
+}

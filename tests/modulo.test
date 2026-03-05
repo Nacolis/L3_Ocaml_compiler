@@ -1,0 +1,23 @@
+function void main() {
+    print_string("Testing modulo operator\n");
+    
+    var a = 10 % 3;
+    print_string("10 % 3 = ");
+    print_int(a);
+    print_newline();
+    
+    var b = 15 % 4;
+    print_string("15 % 4 = ");
+    print_int(b);
+    print_newline();
+    
+    var c = 20 % 5;
+    print_string("20 % 5 = ");
+    print_int(c);
+    print_newline();
+    
+    var d = 7 % 2;
+    print_string("7 % 2 = ");
+    print_int(d);
+    print_newline();
+}

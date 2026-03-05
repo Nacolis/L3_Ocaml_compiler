@@ -1,0 +1,7 @@
+function void main() {
+    var a = true && true;
+    var b = false || true;
+    var c = !false;
+    print_bool(a && b && c);
+    print_newline();
+}

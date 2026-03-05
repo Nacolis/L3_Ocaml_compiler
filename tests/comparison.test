@@ -1,0 +1,10 @@
+function void main() {
+    var a = 5 < 10;
+    var b = 10 <= 10;
+    var c = 15 > 5;
+    var d = 20 >= 20;
+    var e = 5 == 5;
+    var f = 5 != 10;
+    print_bool(a && b && c && d && e && f);
+    print_newline();
+}

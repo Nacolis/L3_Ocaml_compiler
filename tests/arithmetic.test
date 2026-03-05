@@ -1,0 +1,9 @@
+function void main() {
+    var a = 5 + 3;
+    var b = 10 - 4;
+    var c = 6 * 7;
+    var d = 20 / 4;
+    var e = 17 % 5;
+    print_int(a + b + c + d + e);
+    print_newline();
+}

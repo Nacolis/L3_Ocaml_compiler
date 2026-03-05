@@ -1,0 +1,15 @@
+function void main() {
+    print_int(test());
+    print_newline();
+}
+
+function int test()
+{
+    print_string("Testing variable declarations\n");
+    var x = 10;
+    print_string("Value of x: ");
+    print_int(x);
+    print_string("\n");
+    var y = x + 5;
+    return y;
+}

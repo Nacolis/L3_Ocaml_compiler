@@ -1,0 +1,21 @@
+function void main() {
+    print_string("Entrez un entier : ");
+    var i = read_int();
+    print_string("Vous avez saisi : ");
+    print_int(i);
+    print_newline();
+
+    print_string("Entrez un booleen (0 ou 1) : ");
+    var b = read_bool();
+    print_string("Vous avez saisi : ");
+    print_bool(b);
+    print_newline();
+
+    print_string("Entrez une chaine : ");
+    var s = read_string();
+    print_string("Vous avez saisi : ");
+    print_string(s);
+    print_newline();
+}
+
+
